@@ -101,3 +101,7 @@ test('checkIfValid | double quote, default separator', () => {
 
   expect(result).toBeTruthy();
 });
+
+test('checkSpecialCharsAndEmpty | carriage return', () => {
+  expect(checkSpecialCharsAndEmpty('a\rb')).toBeTruthy();
+});
